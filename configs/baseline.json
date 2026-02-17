@@ -1,0 +1,7 @@
+{
+  "user_id": {
+    "dtype": "int64",
+    "missing_pct": 0.0,
+    "mean": 8.0,
+    "std": 4.47213595499958,
+    "min": 
